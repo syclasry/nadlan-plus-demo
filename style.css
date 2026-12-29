@@ -146,3 +146,37 @@ nav a.active{border-color:var(--brand-gold)}
  #kh-print-sheet .kh-chart{break-inside:avoid;border:1px solid #ddd;box-shadow:none}
  #kh-print-sheet .meter span{background:#b48634!important;print-color-adjust:exact}
 }
+
+/* Dedicated management and supplier interfaces */
+.portal-page .portal-top{border-bottom:2px solid #b48634}
+.portal-page .nav{min-height:84px;gap:22px}
+.portal-page .portal-menu{gap:16px}
+.portal-nav-button{background:none;color:#41576a;font-size:14px;font-weight:700;white-space:nowrap;padding:24px 0 22px;border-bottom:3px solid transparent;line-height:1.3}
+.portal-nav-button:hover,.portal-nav-button.active{color:#0b253a;border-color:#b48634}
+.portal-page .portal-link{font-size:13px;padding:8px 11px;white-space:nowrap}
+.portal-page .page{padding-top:32px;min-height:calc(100vh - 172px)}
+.portal-foot{background:#0b253a;color:#fff;padding:22px 0;font-size:13px}
+.portal-foot-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.portal-foot-inner span{color:#d2dce5;font-size:12px}
+.portal-foot-inner a{color:#e8c87e}
+.portal-section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 0 13px}
+.portal-section-heading h2{font-size:20px;margin:0;color:#0b253a}
+.portal-section-heading h3{margin:0}
+.portal-overview-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}
+.portal-overview-grid h3{margin-top:0}
+.portal-chart{min-width:0}
+.portal-chart .portal-section-heading{margin-top:0}
+.portal-meter{margin:16px 0}
+.portal-meter>div:first-child{display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:10px}
+.portal-meter .meter{height:9px;margin:8px 0}
+.portal-status-list{margin:15px 0;display:flex;flex-direction:column}
+.portal-status-list>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}
+.portal-status-list strong{text-align:end;white-space:nowrap}
+.portal-admin .kh-admin-toolbar .seg{flex:1}
+.portal-admin .kh-admin-toolbar .seg button{font-size:13px}
+.portal-admin .kh-admin-toolbar .actions{flex-shrink:0}
+.portal-admin .kh-admin-top{margin-bottom:14px}
+.portal-sample .kh-kpis{margin-bottom:18px}
+@media(max-width:1150px){.portal-page .nav{min-height:76px;gap:12px}.portal-page .portal-menu{gap:4px}.portal-nav-button{padding:13px 10px;text-align:start;border-bottom:1px solid var(--line)}.portal-nav-button.active{color:#855a19;background:#f5eddb;border-radius:7px;border-bottom-color:transparent}.portal-page .portal-link{display:none}.portal-page .portal-customer{display:inline-flex}}
+@media(max-width:740px){.portal-page .nav{min-height:66px}.portal-overview-grid{grid-template-columns:1fr}.portal-page .portal-customer{display:none}.portal-page .page{padding-top:23px}.portal-section-heading h2{font-size:18px}.portal-status-list strong{white-space:normal}.portal-foot{padding:19px 0}.portal-foot-inner{align-items:flex-start;flex-direction:column;gap:8px}}
+@media print{#kh-print-sheet .portal-overview-grid{display:block}#kh-print-sheet .portal-chart,#kh-print-sheet .card{break-inside:avoid}#kh-print-sheet button{display:none!important}}
